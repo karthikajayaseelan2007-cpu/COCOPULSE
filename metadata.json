@@ -1,0 +1,6 @@
+{
+  "name": "COCOCOUNT",
+  "description": "Smart Counting. Transparent Harvesting. AI-powered coconut counting, farmer-wise harvest management, automatic payment calculation, and digital receipts.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
